@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" fill="#F2EBDD"/>
+  <path d="M0 105H1200M0 515H1200M170 0V620M1030 0V620" fill="none" stroke="#E4DACA" stroke-width="2"/>
+  <path d="M0 310H1200" fill="none" stroke="#A8C7E8" stroke-width="32"/>
+  <path d="M0 310H1200" fill="none" stroke="#FAF6EE" stroke-width="2" stroke-dasharray="14 14"/>
+  <path d="M390 0V620M810 0V620" fill="none" stroke="#FAF6EE" stroke-width="24"/>
+  <path d="M390 0V620M810 0V620" fill="none" stroke="#E4DACA" stroke-width="2"/>
+  <circle cx="600" cy="310" r="25" fill="#7FA9D4"/>
+  <circle cx="600" cy="310" r="10" fill="#3B2A1F"/>
+  <g fill="#3B2A1F" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="270" text-anchor="middle" font-size="24" letter-spacing="3">MM ALAM ROAD</text>
+    <text x="600" y="380" text-anchor="middle" font-size="18" letter-spacing="2">GULBERG 2 · LAHORE</text>
+    <text x="1130" y="580" text-anchor="end" font-size="12" letter-spacing="2">SCHEMATIC</text>
+  </g>
+</svg>
